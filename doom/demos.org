@@ -1,0 +1,5 @@
+* doom-font
+
+#+BEGIN_SRC elisp
+  (doom-font )
+#+END_SRC
